@@ -1,20 +1,20 @@
 package com.lothrazar.tinylightbulbs;
 
 import com.lothrazar.library.config.ConfigTemplate;
-import net.minecraftforge.common.ForgeConfigSpec;
-import net.minecraftforge.common.ForgeConfigSpec.BooleanValue;
-import net.minecraftforge.common.ForgeConfigSpec.IntValue;
+import net.neoforged.neoforge.common.ModConfigSpec;
+import net.neoforged.neoforge.common.ModConfigSpec.BooleanValue;
+import net.neoforged.neoforge.common.ModConfigSpec.IntValue;
 
 public class ConfigRegistryLight extends ConfigTemplate {
 
-  private static final ForgeConfigSpec CONFIG;
+  private static final ModConfigSpec CONFIG;
   public static IntValue LED;
   public static IntValue BULB;
   public static IntValue BLOCK;
   public static IntValue PANEL;
   public static BooleanValue SHIMMER;
   static {
-    final ForgeConfigSpec.Builder BUILDER = builder();
+    final ModConfigSpec.Builder BUILDER = builder();
     BUILDER.comment("General settings.  All configs require game restart")
         .comment("Also, to enable colored lighting shimmer effects, ")
         .push(LightBulbMod.MODID);
