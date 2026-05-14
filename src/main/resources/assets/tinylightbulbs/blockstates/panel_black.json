@@ -1,0 +1,10 @@
+{
+  "multipart": [
+        {   "when": { "facing": "down" }, "apply": { "model": "tinylightbulbs:block/panel_black", "uvlock": true } },
+        {   "when": { "facing": "up" }, "apply": { "model": "tinylightbulbs:block/panel_black", "uvlock": true, "x": 180 } },
+        {   "when": { "facing": "north" }, "apply": { "model": "tinylightbulbs:block/panel_black", "uvlock": true, "x": -90 } },
+        {   "when": { "facing": "east" }, "apply": { "model": "tinylightbulbs:block/panel_black", "uvlock": true, "x": -90, "y": 90 } },
+        {   "when": { "facing": "south" }, "apply": { "model": "tinylightbulbs:block/panel_black", "uvlock": true, "x": 90 } },
+        {   "when": { "facing": "west" }, "apply": { "model": "tinylightbulbs:block/panel_black", "uvlock": true, "x": -90, "y": -90 } }
+    ]
+}

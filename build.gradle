@@ -165,6 +165,15 @@ dependencies {
 
   compileOnly "com.blamejared.crafttweaker:CraftTweaker-neoforge-${minecraft_version}:${crafttweaker_version}"
 
+  // 1. Embeddium (Requirement for Colorful Lighting)
+  // Format -> curse.maven:slug-projectID:fileID
+  // localRuntime  "curse.maven:embeddium-908741:6118392"
+//  runtimeOnly "curse.maven:embeddium-908741:5641772"
+
+  // 2. Colorful Lighting for NeoForge 1.21.1
+  // Format -> curse.maven:slug-projectID:fileID
+  localRuntime  "curse.maven:colorful-lighting-1261328:7229137"
+//  runtimeOnly "curse.maven:colorful-lighting-1153689:7947441"
 
     // Example mod dependency using a mod jar from ./libs with a flat dir repository
     // This maps to ./libs/coolmod-${minecraft_version}-${coolmod_version}.jar

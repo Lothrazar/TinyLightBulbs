@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " g ",
+    " t ",
+    " b "
+  ],
+  "key": {
+    "t": {
+      "item": "minecraft:torch"
+    },
+    "b": {
+      "item": "minecraft:stone_button"
+    },
+    "g": {
+      "item": "minecraft:light_gray_stained_glass"
+    }
+  },
+  "result": {
+    "id": "tinylightbulbs:bulb_light_gray",
+    "count": 1
+  }
+}

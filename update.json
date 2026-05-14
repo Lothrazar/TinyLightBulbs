@@ -1,10 +1,9 @@
 {
   "homepage": "https://www.curseforge.com/minecraft/mc-mods/tiny-light-bulbs",
   "promos": {
-    "1.20.1-latest": "0.0.2"
+    "1.21.1-latest": "0.1.0"
   },
-  "1.20.1": {
-    "0.0.1": "Release ",
-    "0.0.2":"Fix panel_yellow light"
+  "1.21.1": {
+    "0.1.0":"Ported to 1.21.  For colored lighting support, replaced Shimmer with https://www.curseforge.com/minecraft/mc-mods/colorful-lighting as a soft dependency.  Instead of blockstates the mod uses a standalone block and item for each dyed color.  "
   }
 }
