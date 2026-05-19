@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "bbb",
+    "bbb",
+    "bbb"
+  ],
+  "key": {
+    "b": {
+      "item": "tinylightbulbs:bulb_red"
+    }
+  },
+  "result": {
+    "id": "tinylightbulbs:bulb_block_red",
+    "count": 1
+  }
+}

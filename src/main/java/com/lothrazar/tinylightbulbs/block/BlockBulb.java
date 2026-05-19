@@ -4,8 +4,6 @@ import com.lothrazar.library.block.BlockFlib;
 import com.lothrazar.library.block.BlockWaterlogFlib;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.world.InteractionHand;
-import net.minecraft.world.item.DyeItem;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.Block;
@@ -35,8 +33,8 @@ public class BlockBulb extends BlockWaterlogFlib {
             .noOcclusion().isValidSpawn(BlockFlib::never).isRedstoneConductor(BlockFlib::never).isSuffocating(BlockFlib::never).isViewBlocking(BlockFlib::never),
         s.tooltip()
             .facingAttachment()
-            .rotateColour(false)
-    // .litWhenPowered()
+//            .rotateColour(false)
+//     .litWhenPowered()
     );
   }
 
@@ -84,16 +82,12 @@ public class BlockBulb extends BlockWaterlogFlib {
 
   @Override
   public BlockState getStateForPlacement(BlockPlaceContext ctx) {
-    BlockState state = this.defaultBlockState().setValue(BlockStateProperties.FACING, ctx.getClickedFace().getOpposite());
-    if (ctx.getHand() == InteractionHand.MAIN_HAND && ctx.getPlayer() != null && ctx.getPlayer().getItemInHand(InteractionHand.OFF_HAND).getItem() instanceof DyeItem dye) {
-      state = state.setValue(COLOUR, dye.getDyeColor());
-    }
-    return state;
+    return this.defaultBlockState().setValue(BlockStateProperties.FACING, ctx.getClickedFace().getOpposite());
   }
 
   @Override
   protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-    super.createBlockStateDefinition(builder.add(COLOUR, BlockStateProperties.FACING));
+    super.createBlockStateDefinition(builder.add(BlockStateProperties.FACING));
   }
 
   @Override

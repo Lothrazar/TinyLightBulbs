@@ -1,0 +1,3 @@
+dependencies {
+  localRuntime "curse.maven:colorful-lighting-1261328:7229137"
+}

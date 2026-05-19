@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "tinylightbulbs:bulb_block_black"
+  },
+  "result": {
+    "id": "tinylightbulbs:bulb_black",
+    "count": 9
+  }
+}
