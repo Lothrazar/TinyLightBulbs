@@ -4,7 +4,7 @@ import java.util.Arrays;
 import java.util.Comparator;
 import java.util.List;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.Block;
 
@@ -16,7 +16,7 @@ public class LightBulbColorMap {
       .toList();
 
   public static Block getDyedBlock(Block current, DyeColor newColor) {
-    ResourceLocation id = BuiltInRegistries.BLOCK.getKey(current);
+    Identifier id = BuiltInRegistries.BLOCK.getKey(current);
     if (id == null || !LightBulbMod.MODID.equals(id.getNamespace())) return null;
 
     String path = id.getPath();
@@ -24,7 +24,7 @@ public class LightBulbColorMap {
       String suffix = "_" + color.getName();
       if (path.endsWith(suffix)) {
         String prefix = path.substring(0, path.length() - suffix.length());
-        ResourceLocation newId = ResourceLocation.fromNamespaceAndPath(LightBulbMod.MODID, prefix + "_" + newColor.getName());
+        Identifier newId = Identifier.fromNamespaceAndPath(LightBulbMod.MODID, prefix + "_" + newColor.getName());
         return BuiltInRegistries.BLOCK.getOptional(newId).orElse(null);
       }
     }

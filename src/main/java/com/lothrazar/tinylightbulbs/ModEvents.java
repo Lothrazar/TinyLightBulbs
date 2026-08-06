@@ -1,6 +1,7 @@
 package com.lothrazar.tinylightbulbs;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.item.DyeItem;
 import net.minecraft.world.item.ItemStack;
@@ -20,18 +21,20 @@ public class ModEvents {
     if (event.getHand() != InteractionHand.MAIN_HAND) return;
 
     ItemStack held = event.getEntity().getItemInHand(event.getHand());
-    if (!(held.getItem() instanceof DyeItem dye)) return;
+    if (!(held.getItem() instanceof DyeItem)) return;
+    var dyeColor = held.get(DataComponents.DYE);
+    if (dyeColor == null) return;
 
     Level level = event.getLevel();
     BlockPos pos = event.getPos();
     BlockState state = level.getBlockState(pos);
 
-    Block newBlock = LightBulbColorMap.getDyedBlock(state.getBlock(), dye.getDyeColor());
+    Block newBlock = LightBulbColorMap.getDyedBlock(state.getBlock(), dyeColor);
     if (newBlock == null || newBlock == state.getBlock()) return;
 
     event.setCanceled(true);
 
-    if (!level.isClientSide) {
+    if (!level.isClientSide()) {
       BlockState newState = newBlock.defaultBlockState();
       if (state.hasProperty(BlockStateProperties.FACING) && newState.hasProperty(BlockStateProperties.FACING)) {
         newState = newState.setValue(BlockStateProperties.FACING, state.getValue(BlockStateProperties.FACING));

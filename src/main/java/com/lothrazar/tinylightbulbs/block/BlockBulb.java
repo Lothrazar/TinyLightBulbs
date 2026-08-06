@@ -49,7 +49,7 @@ public class BlockBulb extends BlockWaterlogFlib {
   }
 
   @Override
-  public boolean propagatesSkylightDown(BlockState p_48740_, BlockGetter p_48741_, BlockPos p_48742_) {
+  protected boolean propagatesSkylightDown(BlockState p_48740_) {
     return true;
   }
   //end abstract
