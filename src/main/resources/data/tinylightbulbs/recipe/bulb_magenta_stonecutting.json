@@ -1,8 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": {
-    "item": "tinylightbulbs:bulb_block_magenta"
-  },
+  "ingredient": "tinylightbulbs:bulb_block_magenta",
   "result": {
     "id": "tinylightbulbs:bulb_magenta",
     "count": 9

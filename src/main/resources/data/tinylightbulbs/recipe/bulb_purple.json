@@ -6,15 +6,9 @@
     " b "
   ],
   "key": {
-    "t": {
-      "item": "minecraft:torch"
-    },
-    "b": {
-      "item": "minecraft:stone_button"
-    },
-    "g": {
-      "item": "minecraft:purple_stained_glass"
-    }
+    "t": "minecraft:torch",
+    "b": "minecraft:stone_button",
+    "g": "minecraft:purple_stained_glass"
   },
   "result": {
     "id": "tinylightbulbs:bulb_purple",

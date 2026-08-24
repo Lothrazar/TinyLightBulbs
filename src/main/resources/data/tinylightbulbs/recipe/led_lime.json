@@ -1,8 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": {
-    "item": "tinylightbulbs:bulb_block_lime"
-  },
+  "ingredient": "tinylightbulbs:bulb_block_lime",
   "result": {
     "id": "tinylightbulbs:led_lime",
     "count": 8

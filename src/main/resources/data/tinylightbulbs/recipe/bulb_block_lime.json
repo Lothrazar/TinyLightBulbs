@@ -6,9 +6,7 @@
     "bbb"
   ],
   "key": {
-    "b": {
-      "item": "tinylightbulbs:bulb_lime"
-    }
+    "b": "tinylightbulbs:bulb_lime"
   },
   "result": {
     "id": "tinylightbulbs:bulb_block_lime",
